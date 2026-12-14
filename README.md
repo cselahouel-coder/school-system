@@ -1,5 +1,7 @@
 # School Management System
 
+▶️ **[Watch Demo Video (`Screen Recording 2026-12-12 204436.mp4`)](Screen%20Recording%202026-12-12%20204436.mp4)**
+
 A complete, self-contained JavaFX 21 School Management System with Login, Students, Teachers, and Grades modules.
 
 ## Requirements
